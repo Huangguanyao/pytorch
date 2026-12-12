@@ -13,6 +13,16 @@
 .. currentmodule:: torch.distributions
 ```
 
+## Usage guides
+
+```{toctree}
+:maxdepth: 1
+
+distributions/bernoulli_log_prob
+distributions/uniform_icdf
+distributions/gamma_entropy
+```
+
 ## {hidden}`Distribution`
 
 ```{eval-rst}
